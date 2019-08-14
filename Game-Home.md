@@ -1,4 +1,4 @@
-My game: Traffic/Highway game where the player has to avoid traffic and survive as long as possible.  
+My game: Traffic/Highway game where the player has to avoid traffic and survive as long as possible. Mad Max themed 
 
 How you win: Thy player reaches the end of the highway. Or reaches a point limit score.
 
@@ -13,7 +13,7 @@ An array for the cars that randomly spawn on the highway. Need to make sure that
 
 Create player movements functions to control how fast you can move for x and y movement variables. 
 
-Create difficulty options for the game, these can var with 'easy', 'medium' and 'hard' this can change speed of the player or the rate at which vehicles and obstacles spawn. 
+Create difficulty options for the game, these can vary with 'easy', 'medium' and 'hard' this can change speed of the player or the rate at which vehicles and obstacles spawn. 
 
 
 
