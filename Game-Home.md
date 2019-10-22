@@ -28,20 +28,22 @@ arrow key movements // makes the player move when pressed
 
 
 functions:
-function startPos //tells the player where to start
-function mainloop //runs game 60 times per second
-playerMove function // moves player
-KeyPressed function // key movement 
-KeyReleased function //  key movement 
+function startPos //tells the player where to start, after death.
+function mainloop //runs game 60 times per second, runs all functions.
+playerMove function // moves player, uses player vars.
+KeyPressed function // key movement registers keys pressed.
+KeyReleased function //  key movement registers when key is released.
 
-enemyMove function // moves all enemies randomly 
-makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas
-drawEnemy function // draws enemies
+enemyMove function // moves all enemies randomly at different random speeds.
+makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas.
+drawEnemy function // draws enemies, stores info (x,y,w,h,c)
 
 colorRect function // draws rectangles
 
 Arrays:
-Enemies (holds objects and enemy vars into an array) // spawns the multiple enemies in the game, up to 4 at one time
+Enemies (holds objects and enemy vars into an array) // spawns the multiple enemies in the game, up to 4 at one time in random sequences. 
+
+lines (holds objects for line info into an array) // spawns and places lines in the game. up to 5 positions with many lines. Array duplicates these lines.
 
 
 
