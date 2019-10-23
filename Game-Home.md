@@ -36,6 +36,7 @@ function mainloop //runs game 60 times per second, runs all functions.
 playerMove function // moves player, uses player vars.
 KeyPressed function // key movement registers keys pressed.
 KeyReleased function //  key movement registers when key is released.
+lineMove function // moves the lines down the canvas.
 
 enemyMove function // moves all enemies randomly at different random speeds.
 makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas.
