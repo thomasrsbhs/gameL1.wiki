@@ -18,7 +18,8 @@ lineXpos, lineYpos, LINE_SIZE, lineYspeed.
 Objects: 
 
 Enemy
-Enemy variables // important info for arrays which spawn the enemies later on 
+Enemy (contains variables) // important info for arrays which spawn the enemies later on.
+line (contains variables) //line info for an array which spawns lines down the canvas the entire game.
 
 
 Events:
@@ -26,6 +27,8 @@ Events:
 arrow key movements // makes the player move when pressed
  document.addEventListener('keydown', keyPressed); // runs key controls
             document.addEventListener('keyup', keyReleased); //  runs key controls
+difficulty prompt //
+Username prompt //
 
 
 
@@ -36,17 +39,20 @@ function mainloop //runs game 60 times per second, runs all functions.
 playerMove function // moves player, uses player vars.
 KeyPressed function // key movement registers keys pressed.
 KeyReleased function //  key movement registers when key is released.
-lineMove function // moves the lines down the canvas.
+lineMove function // moves all lines down the canvas 
+makeLine function //  creates the lines in order and runs through the mainloop.
+drawLine function  // draws the lines through a colorRect (x,y,w,h,c)
 
 enemyMove function // moves all enemies randomly at different random speeds.
 makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas.
 drawEnemy function // draws enemies, stores info (x,y,w,h,c)
 
-colorRect function // draws rectangles
+colorRect function // draws rectangles, both the enemies and the player square.
 
 Arrays:
 
 Enemies (holds objects and enemy vars into an array) // spawns the multiple enemies in the game, up to 4 at one time in random sequences. 
+
 
 lines (holds objects for line info into an array) // spawns and places lines in the game. up to 5 positions with many lines. Array duplicates these lines.
 
