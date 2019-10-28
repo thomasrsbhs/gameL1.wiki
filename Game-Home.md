@@ -24,7 +24,8 @@ line (contains variables) //line info for an array which spawns lines down the c
 
 Events:
 
-arrow key movements // makes the player move when pressed
+keyPressed == true // makes the player move when pressed
+keyReleased == true // stops the player moving when the key is released
  document.addEventListener('keydown', keyPressed); // runs key controls
             document.addEventListener('keyup', keyReleased); //  runs key controls
 difficulty prompt //
