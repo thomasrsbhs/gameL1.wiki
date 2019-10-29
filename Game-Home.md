@@ -13,7 +13,7 @@ Code needed:
 variables and consts:
 playerXpos, playerYpos, PLAYER_SIZE, playerYspeed.
 enemyXpos, enemyYpos, enemyYspeed, ENEMY_SIZE.
-lineXpos, lineYpos, LINE_SIZE, lineYspeed.
+lineXpos, lineYpos, LINE_HEIGHT, LINE_WIDTH, lineYspeed.
 
 Objects: 
 
