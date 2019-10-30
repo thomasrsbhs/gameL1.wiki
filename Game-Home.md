@@ -14,6 +14,11 @@ variables and consts:
 playerXpos, playerYpos, PLAYER_SIZE, playerYspeed.
 enemyXpos, enemyYpos, enemyYspeed, ENEMY_SIZE.
 lineXpos, lineYpos, LINE_HEIGHT, LINE_WIDTH, lineYspeed.
+gameRun 
+totalLines
+totalEnemies
+
+
 
 Objects: 
 
@@ -28,8 +33,8 @@ keyPressed == true // makes the player move when pressed
 keyReleased == true // stops the player moving when the key is released
  document.addEventListener('keydown', keyPressed); // runs key controls
             document.addEventListener('keyup', keyReleased); //  runs key controls
-difficulty prompt //
-Username prompt //
+difficulty prompt // creates a prompt for the player to enter their chosen difficulty
+Username prompt // Creates a prompt for the player to enter their username that will store and display at the end of the game 
 
 
 
@@ -47,6 +52,8 @@ drawLine function  // draws the lines through a colorRect (x,y,w,h,c)
 enemyMove function // moves all enemies randomly at different random speeds.
 makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas.
 drawEnemy function // draws enemies, stores info (x,y,w,h,c)
+drawText fucntion //
+drawImg function //
 
 colorRect function // draws rectangles, both the enemies and the player square.
 
