@@ -14,18 +14,22 @@ variables and consts:
 playerXpos, playerYpos, PLAYER_SIZE, playerYspeed.
 enemyXpos, enemyYpos, enemyYspeed, ENEMY_SIZE.
 lineXpos, lineYpos, LINE_HEIGHT, LINE_WIDTH, lineYspeed.
-gameRun 
-totalLines
-totalEnemies
-
+gameRun == true // runs all functions game plays
+gameRun == false // game ends, goes to score screen
+totalLines // used to limit total amount of lines
+totalEnemies // limits total amount of enemies
+score++ // increases the score counter
 
 
 Objects: 
 
-Enemy
-Enemy (contains variables) // important info for arrays which spawn the enemies later on.
-line (contains variables) //line info for an array which spawns lines down the canvas the entire game.
+enemy = {
+enemy variables // important info for arrays which spawn the enemies later on.
+enemyXpos, enemyYpos, enemyYspeed, ENEMY_SIZE.
 
+line = {  //line info for an array which spawns lines down the canvas the entire game.
+line variables:
+lineXpos, lineYpos, LINE_HEIGHT, LINE_WIDTH, lineYspeed, LINE_GAP, LINE_H_GAP.
 
 Events:
 
@@ -34,17 +38,18 @@ keyReleased == true // stops the player moving when the key is released
  document.addEventListener('keydown', keyPressed); // runs key controls
             document.addEventListener('keyup', keyReleased); //  runs key controls
 difficulty prompt // creates a prompt for the player to enter their chosen difficulty
-Username prompt // Creates a prompt for the player to enter their username that will store and display at the end of the game 
+Username prompt // Creates a prompt for the player to enter their username that will store and display at the end of the 
+.toLowercase // converts all text entered to lower case for the difficulty to run, in case of typos
 
 
 
 functions:
-
+mainloop //runs game 60 times per second, runs all functions.
 function startPos //tells the player where to start, after death.
-function mainloop //runs game 60 times per second, runs all functions.
 playerMove function // moves player, uses player vars.
 KeyPressed function // key movement registers keys pressed.
 KeyReleased function //  key movement registers when key is released.
+
 lineMove function // moves all lines down the canvas 
 makeLine function //  creates the lines in order and runs through the mainloop.
 drawLine function  // draws the lines through a colorRect (x,y,w,h,c)
@@ -52,10 +57,11 @@ drawLine function  // draws the lines through a colorRect (x,y,w,h,c)
 enemyMove function // moves all enemies randomly at different random speeds.
 makeEnemy function //  spawns enemies, responsible for random enemy positions when spawning on the canvas.
 drawEnemy function // draws enemies, stores info (x,y,w,h,c)
-drawText fucntion //
-drawImg function //
 
+drawImg function // draws images in the canvas
 colorRect function // draws rectangles, both the enemies and the player square.
+colorText // draws text in the game over screen
+
 
 Arrays:
 
