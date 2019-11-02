@@ -49,6 +49,7 @@ function startPos //tells the player where to start, after death.
 playerMove function // moves player, uses player vars.
 KeyPressed function // key movement registers keys pressed.
 KeyReleased function //  key movement registers when key is released.
+manageTraffic // manages the position of the enemies so they don't spawn on a line
 
 lineMove function // moves all lines down the canvas 
 makeLine function //  creates the lines in order and runs through the mainloop.
