@@ -22,7 +22,7 @@ When building the program the initial planning helped set the larger targets / n
 
 The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.  
 
-The branching options with github was also very helpful as I could test different aspects of my code individually and see how it evolved my game. It was helpful for justifying and deciding on important design decisions for my program, rather than being unsure of what things to test and experiment with.
+The branching options with github were also very helpful as I could test different aspects of my code individually and see how it evolved my game. It was helpful for justifying and deciding on important design decisions for my program, rather than being unsure of what things to test and experiment with.
 
  
 
