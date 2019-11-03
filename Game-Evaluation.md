@@ -1,12 +1,12 @@
 Describe 2 relevant implications:
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
-Usability =  the effect to which how easily a user can play our program and understand how it functions throughout the testing.
+Usability =  the effect to which something is usable and effective, how easily a user can play our program and understand how it functions throughout the testing.
 End-user considerations =
    
 Explain 2 relevant implications :
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program. 
  
-Usability = This is to ensure that the player can understand the rules and controls of the game to prevent confusion and grief so they can actually play and enjoy. 
+Usability = This is to ensure that the player can understand the rules and controls of the game to prevent confusion and grief so they can actually play and enjoy. How well the game plays smoothly, with ethical and entertaining game play ideas. 
   
 
 Addressing 2 relevant implications: 
