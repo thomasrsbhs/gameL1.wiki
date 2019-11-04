@@ -1,13 +1,13 @@
-Describe 2 relevant implications:
+**Describe 2 relevant implications:**
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
 
 Usability =  the effect to which something is usable and effective, how easily a user can play our program and understand how it functions throughout the testing.
 
-End-user considerations = How well our program fits and caters to the user and the audience it is targeted towards. 
-   Using certain methods to make the experience as helpful and productive as possible. In this case, making the game fun and work.  
+End-user considerations = How well our program fits and caters to the user and the audience it is targeted towards.
+Using certain methods to make the experience as helpful and productive as possible. In this case, making the game fun and work.  
 
-Explain 2 relevant implications :
+**Explain 2 relevant implications :**
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program. 
  
 Usability = This is to ensure that the player can understand the rules and controls of the game to prevent confusion and grief so they can actually play and enjoy. How well the game plays smoothly, with ethical and entertaining game play ideas. 
@@ -20,7 +20,7 @@ Usability = I have provided this through the use of username prompts and difficu
 
  
 
-discussing how the information from planning, testing and trialing of components assisted in the development of a high-quality outcome:
+**discussing how the information from planning, testing and trialing of components assisted in the development of a high-quality outcome:**
 
 When building the program the initial planning helped set the larger targets / needs of the program. When using the projects area of GitHub where I created the tickets for the smaller parts steps of the program it was very helpful for the efficiency that the game was made. I was constantly evaluating what are the next small steps that help me stay on track and productive as it stopped me trying to take on a big problem all at once but do smaller steps and this helped me pick up problems and solve them while they were easier to manage.  
 
