@@ -1,8 +1,12 @@
 Describe 2 relevant implications:
+
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
+
 Usability =  the effect to which something is usable and effective, how easily a user can play our program and understand how it functions throughout the testing.
-End-user considerations =
-   
+
+End-user considerations = How well our program fits and caters to the user and the audience it is targeted towards. 
+   Using certain methods to make the experience as helpful and productive as possible. In this case, making the game fun and work.  
+
 Explain 2 relevant implications :
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program. 
  
@@ -22,7 +26,7 @@ When building the program the initial planning helped set the larger targets / n
 
 The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.  
 
-The branching options with github were also very helpful as I could test different aspects of my code individually and see how it evolved my game. It was helpful for justifying and deciding on important design decisions for my program, rather than being unsure of what things to test and experiment with.
+The branching options with github were also very helpful as I could test different aspects of my code individually and see how it evolved my game. It was helpful for justifying and deciding on important design decisions for my program, rather than being unsure of what things to test and experiment with. This is how the Git-hub branching options helped me make my  game higher quality.
 
  
 
