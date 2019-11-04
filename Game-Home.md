@@ -11,6 +11,8 @@ Score will be counted with an array based on the time the player survives for. O
 Code needed:
 
 variables and consts:
+
+
 playerXpos, playerYpos, PLAYER_SIZE, playerYspeed.
 enemyXpos, enemyYpos, enemyYspeed, ENEMY_SIZE.
 lineXpos, lineYpos, LINE_HEIGHT, LINE_WIDTH, lineYspeed.
@@ -51,7 +53,7 @@ KeyPressed function // key movement registers keys pressed.
 KeyReleased function //  key movement registers when key is released.
 manageTraffic // manages the position of the enemies so they don't spawn on a line
 
-lineMove function // moves all lines down the canvas 
+lineMove function // moves all lines down the canvas (Y down)
 makeLine function //  creates the lines in order and runs through the mainloop.
 drawLine function  // draws the lines through a colorRect (x,y,w,h,c)
 
