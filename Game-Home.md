@@ -21,6 +21,7 @@ gameRun == false // game ends, goes to score screen
 totalLines // used to limit total amount of lines
 totalEnemies // limits total amount of enemies
 score++ // increases the score counter
+lineRowCount // limits the number of lines
 
 
 Objects: 
