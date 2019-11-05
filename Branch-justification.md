@@ -12,3 +12,6 @@ This version of my game makes use of multiple enemies which spawn and move with 
 This version of the game uses prompts for difficulty selection which accounts for user error by accepting both lower and uppercase and allowing re-entries for incorrect entries. The username prompt was added to allow more involvement with the game. Usability and Player choice is important which is why the prompts are there for user convenience.  
 Overall the 'master' branch has been selected as it is more fun for the user and makes use of more complex code which add new elements to the mix of the program.  
 
+The 'faster' branch of the game makes the player car faster than the other versions
+the 'more enemies' branch spawns more enemies on the canvas depending on the difficulty
+
